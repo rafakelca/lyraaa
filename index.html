@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selamat Tahun Baru 2027, Lyraa</title>
+<meta name="claude:search" content="A phone-style romantic (opens with a playful love question, then a heart fountain) New Year 2027 greeting app in Indonesian with separate pages for a countdown, photo polaroids, a love letter and wishes. Bottom navigation, a bottom sheet menu, fireworks, balloons and hearts in burgundy, red, pink and white.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="amplop">
+  <div class="surat"><span>♥</span></div>
+  <h2>Untuk maniezzkuu Lyraa</h2>
+  <p>Kamu sayang aku nggak?</p>
+  <div class="pilih"><button id="sayang">Sayang ♥</button><button id="nggak">Nggak</button></div>
+</div>
+<canvas id="langit"></canvas>
+
+<main>
+  <div class="bendera" id="bendera"></div>
+  <section class="hal" id="h-beranda">
+    <div class="balon"><i></i><i></i><i></i></div>
+    <h1>Selamat Tahun Baru 2027 <span>Lyraa</span></h1>
+    <div class="hitung" id="waktu"></div>
+    <canvas id="mancur" width="720" height="600" role="img" aria-label="Air mancur hati yang membentuk love"></canvas>
+    <button id="pancar" aria-pressed="false">💗 Pancarkan cinta</button>
+    <p class="orn">❦</p>
+  </section>
+  <section class="hal" id="h-foto">
+    <h2>Kenangan kita</h2>
+    <div class="galeri" id="galeri"></div>
+  </section>
+  <section class="hal" id="h-surat">
+    <h2>Surat kecil</h2>
+    <div class="kertas" id="kertas"></div>
+    <p class="orn">♥</p>
+  </section>
+  <section class="hal harap" id="h-harapan">
+    <h2>Harapan 2027</h2>
+    <p style="margin-bottom:1rem">Ketuk yang mau kita wujudkan bareng.</p>
+    <button aria-pressed="false">Semoga kamu selalu sehat dan bahagia</button>
+    <button aria-pressed="false">Semua impianmu pelan-pelan tercapai</button>
+    <button aria-pressed="false">Lebih sering ketemu dan Jalan-jalan berdua</button>
+    <button aria-pressed="false">Saling dengerin cerita</button>
+    <button aria-pressed="false">Foto bareng yang banyak</button>
+    <button aria-pressed="false">Tetap saling sabar dan saling jaga</button>
+    <p class="orn">❦</p>
+  </section>
+</main>
+
+<nav>
+  <button data-ke="beranda"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3z"/></svg>Beranda</button>
+  <button data-ke="foto"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5"/></svg>Foto</button>
+  <button data-ke="surat"><svg viewBox="0 0 24 24"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Surat</button>
+  <button id="menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
+</nav>
+<div id="tirai"></div>
+<div id="sheet" role="dialog" aria-label="Menu">
+  <button data-ke="harapan">Harapan 2027</button>
+  <button id="api">Nyalakan kembang api</button>
+  <button id="toggle">Matikan hati berjatuhan</button>
+  <button id="ulang">Tanya aku lagi</button>
+  <button id="tutup">Tutup menu</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
